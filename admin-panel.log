@@ -1,0 +1,7 @@
+
+> supabase-clone@1.0.0 dev:admin
+> npm run dev --workspace=admin-panel
+
+
+> admin-panel@1.0.0 dev
+> next dev

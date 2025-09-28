@@ -1,0 +1,12 @@
+{
+  "name": "supabase-clone",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev --workspace=api-server",
+    "dev:admin": "npm run dev --workspace=admin-panel"
+  }
+}

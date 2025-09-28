@@ -1,0 +1,19 @@
+# Dependencies
+/node_modules
+/packages/api-server/node_modules
+/packages/admin-panel/node_modules
+/packages/admin-panel/.next
+/packages/admin-panel/out
+
+# Lockfiles
+package-lock.json
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.DS_Store
+Thumbs.db
